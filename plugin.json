@@ -1,16 +1,19 @@
 {
   "id": "pc-power",
   "name": "Питание ПК",
-  "version": "1.0.0",
-  "description": "Выключение и перезагрузка компьютера в локальной сети голосом: «выключи компьютер» с подтверждением, отмена выключения, проверка связи. Работает через локальный сервис jarvis-pc-power на ПК.",
+  "version": "1.0.1",
+  "description": "Выключение и перезагрузка компьютера в локальной сети голосом: «выключи компьютер» с переспросом и отменой на этапе подтверждения, проверка связи. Работает через локальный сервис jarvis-pc-power на ПК.",
+  "author": "vvqe",
+  "homepage": "https://github.com/vvqe/yajarvis-plugin-pc-power",
   "kind": "lua",
   "main": "main.lua",
   "api": 1,
   "category": "system",
-  "icon": "power",
+  "icon": "icon.svg",
+  "provides": ["commands"],
   "permissions": ["network", "commands", "tools"],
   "network_allow": ["192.168.0.0/24"],
-  "min_core": "0.10.5",
+  "min_core": "0.11.2",
   "settings": [
     {
       "key": "pc_url",
