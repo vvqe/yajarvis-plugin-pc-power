@@ -1,8 +1,8 @@
 {
   "id": "pc-power",
   "name": "Питание ПК",
-  "version": "1.0.1",
-  "description": "Выключение и перезагрузка компьютера в локальной сети голосом: «выключи компьютер» с переспросом и отменой на этапе подтверждения, проверка связи. Работает через локальный сервис jarvis-pc-power на ПК.",
+  "version": "1.0.2",
+  "description": "Выключение и перезагрузка компьютера голосом в локальной сети. Сначала запустите сервер на ПК: в папке pc-server репозитория выполните powershell -ExecutionPolicy Bypass -File install.ps1 (Windows, Node.js 18+). Скрипт создаст config.json и автозагрузку и напечатает адрес и токен — вставьте их в настройки ниже.",
   "author": "vvqe",
   "homepage": "https://github.com/vvqe/yajarvis-plugin-pc-power",
   "kind": "lua",
@@ -21,14 +21,14 @@
       "type": "text",
       "default": "http://192.168.0.135:8765",
       "required": true,
-      "hint": "Например http://192.168.0.135:8765 — без слэша в конце"
+      "hint": "Адрес из вывода install.ps1 («Адрес сервиса»), например http://192.168.0.135:8765 — без слэша в конце"
     },
     {
       "key": "token",
       "label": "Токен доступа",
       "type": "password",
       "required": true,
-      "hint": "Токен из config.json сервиса jarvis-pc-power на ПК"
+      "hint": "Токен из вывода install.ps1 («Токен доступа») или поле token в pc-server/config.json на ПК"
     }
   ]
 }
