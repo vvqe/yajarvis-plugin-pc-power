@@ -1,0 +1,7 @@
+{
+  "port": 8765,
+  "token": "replace-with-random-hex-token-from-install.ps1",
+  "allowCidr": "192.168.0.0/24",
+  "dryRun": false,
+  "shutdownDelaySec": 5
+}

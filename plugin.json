@@ -1,0 +1,31 @@
+{
+  "id": "pc-power",
+  "name": "Питание ПК",
+  "version": "1.0.0",
+  "description": "Выключение и перезагрузка компьютера в локальной сети голосом: «выключи компьютер» с подтверждением, отмена выключения, проверка связи. Работает через локальный сервис jarvis-pc-power на ПК.",
+  "kind": "lua",
+  "main": "main.lua",
+  "api": 1,
+  "category": "system",
+  "icon": "power",
+  "permissions": ["network", "commands", "tools"],
+  "network_allow": ["192.168.0.0/24"],
+  "min_core": "0.10.5",
+  "settings": [
+    {
+      "key": "pc_url",
+      "label": "Адрес сервиса на ПК",
+      "type": "text",
+      "default": "http://192.168.0.135:8765",
+      "required": true,
+      "hint": "Например http://192.168.0.135:8765 — без слэша в конце"
+    },
+    {
+      "key": "token",
+      "label": "Токен доступа",
+      "type": "password",
+      "required": true,
+      "hint": "Токен из config.json сервиса jarvis-pc-power на ПК"
+    }
+  ]
+}
